@@ -1,0 +1,277 @@
+                                                   The Jenner System               05:22 Monday, December 28, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalePrice                                              
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1  26591733230  26591733230     37.72    <.0001
+                        Error                  78  54985836685    704946624                    
+                        Corrected Total        79  81577569915                                 
+
+                               Root MSE               26551    R-Square            0.3260
+                               Dependent Mean        164008    Adj R-Sq            0.3173
+                               Coeff Var           16.18877
+
+                                                  Parameter Estimates                            
+
+                                             Parameter    Standard                       Variance
+                      Variable         DF     Estimate       Error   t Value  Pr > |t|  Inflation
+                      ---------  --------  -----------  ----------  --------  --------  ---------
+                      Intercept         1       194198  5742.34173     33.82    <.0001          0
+                      Age_Sold          1  -1050.09766   170.97574     -6.14    <.0001    1.00000
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalePrice                                              
+
+                                                   Output Statistics                                   
+
+                                                        Std                                            
+                                                      Error                                            
+                          Dependent    Predicted       Mean               Std Error   Student          
+                     Obs   Variable        Value    Predict     Residual   Residual  Residual  Cook's D
+                --------  ---------  -----------  ---------  -----------  ---------  --------  --------
+                       1      88438  141693.1748  4691.7188  -53255.1748  26133.014    -2.038     0.067
+                       2      97276  147993.7607  3950.9826  -50717.7607  26255.216    -1.932     0.042
+                       3     121114  154294.3467  3363.4887  -33180.3467  26336.924    -1.260     0.013
+                       4     137952  160594.9326  3020.0336  -22642.9326  26378.514    -0.858     0.005
+                       5     166290  172146.0068  3250.7879   -5856.0068  26351.072    -0.222     0.000
+                       6     167128  178446.5928  3786.6398  -11318.5928  26279.421    -0.431     0.002
+                       7     190966  184747.1787  4496.0442    6218.8213  26167.388     0.238     0.001
+                       8     199804  191047.7647  5309.8909    8756.2353  26014.451     0.337     0.002
+                       9     177642  134342.4912  5669.3348   43299.5088  25938.490     1.669     0.067
+                      10     172980  145893.5654  4184.5417   27086.4346  26219.005     1.033     0.014
+                      11     188818  152194.1514  3537.1736   36623.8486  26314.160     1.392     0.018
+                      12     197656  158494.7373  3101.2190   39161.2627  26369.093     1.485     0.015
+                      13     144994  164795.3232  2971.2415  -19801.3232  26384.055    -0.751     0.004
+                      14     161832  171095.9092  3184.9251   -9263.9092  26359.114    -0.351     0.001
+                      15     190170  182646.9834  4245.2280    7523.0166  26209.248     0.287     0.001
+                      16     149008  188947.5694  5030.0004  -39939.5694  26070.016    -1.532     0.044
+                      17     172846  195248.1553  5889.3634  -22402.1553  25889.419    -0.865     0.019
+                      18     127684  138542.8818  5099.2636  -10858.8818  26056.556    -0.417     0.003
+                      19     126522  144843.4678  4306.7563  -18321.4678  26199.208    -0.699     0.007
+                      20     154860  156394.5420  3216.8893   -1534.5420  26355.232    -0.058     0.000
+                      21     155698  162695.1279  2976.1567   -6997.1279  26383.501    -0.265     0.000
+                      22     179536  168995.7139  3077.5633   10540.2861  26371.864     0.400     0.001
+                      23     188374  175296.2998  3491.4233   13077.7002  26320.270     0.497     0.002
+                      24     220212  181596.8858  4124.7343   38615.1142  26228.481     1.472     0.027
+                      25     233550  193147.9600  5596.6812   40402.0400  25954.263     1.557     0.056
+                      26     118888  136442.6865  5380.9843  -17554.6865  25999.839    -0.675     0.010
+                      27     127726  142743.2724  4560.5995  -15017.2724  26156.214    -0.574     0.005
+                      28     133564  149043.8584  3840.2993  -15479.8584  26271.633    -0.589     0.004
+                      29     150402  155344.4443  3286.5611   -4942.4443  26346.634    -0.188     0.000
+                      30     178740  166895.5186  3005.4792   11844.4814  26380.177     0.449     0.001
+                      31     179578  173196.1045  3324.1483    6381.8955  26341.918     0.242     0.000
+                      32     161416  179496.6904  3895.0960  -18080.6904  26263.565    -0.688     0.005
+                      33     170254  185797.2764  4625.8338  -15543.2764  26144.756    -0.595     0.006
+                      34     202092  192097.8623  5452.4910    9994.1377  25984.937     0.385     0.003
+                      35     161430  140643.0771  4825.3339   20786.9229  26108.672     0.796     0.011
+                      36     162268  146943.6631  4065.8447   15324.3369  26237.674     0.584     0.004
+                      37     168106  153244.2490  3447.1863   14861.7510  26326.100     0.565     0.003
+                      38     176944  159544.8350  3056.1166   17399.1650  26374.358     0.660     0.003
+                      39     132282  165845.4209  2983.5144  -33563.4209  26382.670    -1.272     0.010
+                      40     145620  177396.4951  3682.9301  -31776.4951  26294.156    -1.209     0.014
+                      41     161458  183697.0811  4369.0908  -22239.0811  26188.884    -0.849     0.010
+                      42     170296  189997.6670  5169.0125  -19701.6670  26042.810    -0.757     0.011
+                      43     140134  133292.3935  5815.6889    6841.6065  25906.069     0.264     0.002
+                      44     156972  139592.9795  4961.2434   17379.0205  26083.188     0.666     0.008
+                      45     185310  151144.0537  3632.9830   34165.9463  26301.104     1.299     0.016
+                      46     186148  157444.6396  3154.9541   28703.3604  26362.718     1.089     0.008
+                      47     191986  163745.2256  2968.7809   28240.7744  26384.332     1.070     0.007
+                      48     158824  170045.8115  3127.0336  -11221.8115  26366.044    -0.426     0.001
+                      49     190662  176346.3975  3584.3790   14315.6025  26307.772     0.544     0.003
+                      50     204000  187897.4717  4893.0137   16102.5283  26096.073     0.617     0.007
+                      51     219838  194198.0576  5742.3417   25639.9424  25922.425     0.989     0.024
+                      52      98176  137492.7842  5239.2278  -39316.7842  26028.775    -1.511     0.046
+                      53     122014  143793.3701  4432.1977  -21779.3701  26178.278    -0.832     0.010
+                      54     138852  150093.9560  3734.1665  -11241.9560  26286.929    -0.428     0.002
+                      55     152190  161645.0303  2993.2964   -9455.0303  26381.562    -0.358     0.001
+                      56     150028  167945.6162  3036.9257  -17917.6162  26376.575    -0.679     0.003
+                      57     158866  174246.2022  3404.5215  -15380.2022  26331.651    -0.584     0.003
+                      58     182704  180546.7881  4007.9134    2157.2119  26246.586     0.082     0.000
+                      59     199542  186847.3740  4758.2274   12694.6260  26120.986     0.486     0.004
+                      60     173880  135392.5888  5524.3951   38487.4112  25969.746     1.482     0.050
+                      61     174718  141693.1748  4691.7188   33024.8252  26133.014     1.264     0.026
+                      62     198556  147993.7607  3950.9826   50562.2393  26255.216     1.926     0.042
+                      63     165394  154294.3467  3363.4887   11099.6533  26336.924     0.421     0.001
+                      64     197232  160594.9326  3020.0336   36637.0674  26378.514     1.389     0.013
+                      65     116070  172146.0068  3250.7879  -56076.0068  26351.072    -2.128     0.034
+                      66     131908  178446.5928  3786.6398  -46538.5928  26279.421    -1.771     0.033
+                      67     140746  184747.1787  4496.0442  -44001.1787  26167.388    -1.682     0.042
+                      68     164584  191047.7647  5309.8909  -26463.7647  26014.451    -1.017     0.022
+                      69     127422  134342.4912  5669.3348   -6920.4912  25938.490    -0.267     0.002
+                      70     155760  145893.5654  4184.5417    9866.4346  26219.005     0.376     0.002
+                      71     156598  152194.1514  3537.1736    4403.8486  26314.160     0.167     0.000
+                      72     165436  158494.7373  3101.2190    6941.2627  26369.093     0.263     0.000
+                      73     189274  164795.3232  2971.2415   24478.6768  26384.055     0.928     0.005
+                      74     188112  171095.9092  3184.9251   17016.0908  26359.114     0.646     0.003
+                      75     216450  182646.9834  4245.2280   33803.0166  26209.248     1.290     0.022
+                      76     217288  188947.5694  5030.0004   28340.4306  26070.016     1.087     0.022
+                      77     241126  195248.1553  5889.3634   45877.8447  25889.419     1.772     0.081
+                      78     119464  138542.8818  5099.2636  -19078.8818  26056.556    -0.732     0.010
+                      79     109302  144843.4678  4306.7563  -35541.4678  26199.208    -1.357     0.025
+                      80     122640  156394.5420  3216.8893  -33754.5420  26355.232    -1.281     0.012
+
+                                          
+                                       Sum of Residuals                         0
+                                       Sum of Squared Residuals       54985836685
+                                       Predicted Residual SS (PRESS)  58049403838
+
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalePrice                                              
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                                                           R-Square Selection Method                                                                                            
+
+Model Index  Number in Model  R-Square  Adjusted R-Square       C(p)  Variables in Model                                                                                                                        
+-----------  ---------------  --------  -----------------  ---------  ------------------------------------------------------------------------------------------------------------------------------------------
+          1                1    0.6246             0.6198   703.6968  Gr_Liv_Area                                                                                                                               
+          2                1    0.3260             0.3173  1323.8248  Age_Sold                                                                                                                                  
+          3                1    0.3197             0.3110  1336.8696  Year_Built                                                                                                                                
+          4                1    0.1230             0.1117  1745.4485  Basement_Area                                                                                                                             
+          5                1    0.1020             0.0905  1789.0186  Garage_Area                                                                                                                               
+          6                1    0.0297             0.0173  1939.0527  Mo_Sold                                                                                                                                   
+          7                1    0.0083            -0.0044  1983.6248  Yr_Sold                                                                                                                                   
+          8                1    0.0067            -0.0060  1986.8114  Lot_Area                                                                                                                                  
+          9                1    0.0033            -0.0095  1993.8999  Deck_Porch_Area                                                                                                                           
+         10                1    0.0001            -0.0127  2000.5735  Bedroom_AbvGr                                                                                                                             
+         11                1    0.0001            -0.0127  2000.5735  Total_Bathroom                                                                                                                            
+         12                1    0.0000            -0.0128  2000.7949  Fireplaces                                                                                                                                
+         13                2    0.8051             0.8001   330.6715  Gr_Liv_Area Age_Sold                                                                                                                      
+         14                2    0.8015             0.7963   338.2330  Year_Built Gr_Liv_Area                                                                                                                    
+         15                2    0.7312             0.7242   484.2862  Gr_Liv_Area Basement_Area                                                                                                                 
+         16                2    0.6312             0.6216   691.8843  Gr_Liv_Area Deck_Porch_Area                                                                                                               
+         17                2    0.6304             0.6208   693.5588  Lot_Area Gr_Liv_Area                                                                                                                      
+         18                2    0.6301             0.6205   694.2340  Gr_Liv_Area Mo_Sold                                                                                                                       
+         19                2    0.6290             0.6194   696.4217  Gr_Liv_Area Yr_Sold                                                                                                                       
+         20                2    0.6290             0.6193   696.5872  Gr_Liv_Area Garage_Area                                                                                                                   
+         21                2    0.6263             0.6166   702.0094  Gr_Liv_Area Bedroom_AbvGr                                                                                                                 
+         22                2    0.6263             0.6166   702.0094  Gr_Liv_Area Total_Bathroom                                                                                                                
+         23                2    0.6246             0.6148   705.6968  Gr_Liv_Area Fireplaces                                                                                                                    
+         24                2    0.4847             0.4713   996.1637  Basement_Area Age_Sold                                                                                                                    
+         25                3    0.9390             0.9366    54.7244  Gr_Liv_Area Basement_Area Age_Sold                                                                                                        
+         26                3    0.9377             0.9352    57.4518  Year_Built Gr_Liv_Area Basement_Area                                                                                                      
+         27                3    0.8255             0.8186   290.3531  Lot_Area Gr_Liv_Area Age_Sold                                                                                                             
+         28                3    0.8214             0.8144   298.8761  Lot_Area Year_Built Gr_Liv_Area                                                                                                           
+         29                3    0.8079             0.8003   326.9006  Gr_Liv_Area Bedroom_AbvGr Age_Sold                                                                                                        
+         30                3    0.8079             0.8003   326.9006  Gr_Liv_Area Total_Bathroom Age_Sold                                                                                                       
+         31                3    0.8072             0.7995   328.4977  Gr_Liv_Area Deck_Porch_Area Age_Sold                                                                                                      
+         32                3    0.8063             0.7987   330.2419  Year_Built Gr_Liv_Area Yr_Sold                                                                                                            
+         33                3    0.8063             0.7987   330.2419  Year_Built Gr_Liv_Area Age_Sold                                                                                                           
+         34                3    0.8063             0.7987   330.2419  Gr_Liv_Area Yr_Sold Age_Sold                                                                                                              
+         35                3    0.8061             0.7984   330.7582  Gr_Liv_Area Garage_Area Age_Sold                                                                                                          
+         36                3    0.8060             0.7984   330.8147  Gr_Liv_Area Mo_Sold Age_Sold                                                                                                              
+         37                4    0.9667             0.9649    -0.8149  Lot_Area Gr_Liv_Area Basement_Area Age_Sold                                                                                               
+         38                4    0.9650             0.9632     2.6333  Lot_Area Year_Built Gr_Liv_Area Basement_Area                                                                                             
+         39                4    0.9399             0.9367    54.7381  Gr_Liv_Area Mo_Sold Basement_Area Age_Sold                                                                                                
+         40                4    0.9391             0.9358    56.5292  Gr_Liv_Area Garage_Area Basement_Area Age_Sold                                                                                            
+         41                4    0.9390             0.9358    56.6070  Gr_Liv_Area Bedroom_AbvGr Basement_Area Age_Sold                                                                                          
+         42                4    0.9390             0.9358    56.6070  Gr_Liv_Area Basement_Area Total_Bathroom Age_Sold                                                                                         
+         43                4    0.9390             0.9358    56.6711  Gr_Liv_Area Basement_Area Deck_Porch_Area Age_Sold                                                                                        
+         44                4    0.9390             0.9357    56.7193  Year_Built Gr_Liv_Area Yr_Sold Basement_Area                                                                                              
+         45                4    0.9390             0.9357    56.7193  Year_Built Gr_Liv_Area Basement_Area Age_Sold                                                                                             
+         46                4    0.9390             0.9357    56.7193  Gr_Liv_Area Yr_Sold Basement_Area Age_Sold                                                                                                
+         47                4    0.9390             0.9357    56.7244  Gr_Liv_Area Fireplaces Basement_Area Age_Sold                                                                                             
+         48                4    0.9389             0.9357    56.8312  Year_Built Gr_Liv_Area Mo_Sold Basement_Area                                                                                              
+         49                5    0.9673             0.9651    -0.1111  Lot_Area Gr_Liv_Area Mo_Sold Basement_Area Age_Sold                                                                                       
+         50                5    0.9668             0.9645     0.9657  Lot_Area Gr_Liv_Area Garage_Area Basement_Area Age_Sold                                                                                   
+         51                5    0.9667             0.9645     1.0543  Lot_Area Gr_Liv_Area Bedroom_AbvGr Basement_Area Age_Sold                                                                                 
+         52                5    0.9667             0.9645     1.0543  Lot_Area Gr_Liv_Area Basement_Area Total_Bathroom Age_Sold                                                                                
+         53                5    0.9667             0.9644     1.1821  Lot_Area Gr_Liv_Area Basement_Area Deck_Porch_Area Age_Sold                                                                               
+         54                5    0.9667             0.9644     1.1840  Lot_Area Year_Built Gr_Liv_Area Yr_Sold Basement_Area                                                                                     
+         55                5    0.9667             0.9644     1.1840  Lot_Area Year_Built Gr_Liv_Area Basement_Area Age_Sold                                                                                    
+         56                5    0.9667             0.9644     1.1840  Lot_Area Gr_Liv_Area Yr_Sold Basement_Area Age_Sold                                                                                       
+         57                5    0.9667             0.9644     1.1851  Lot_Area Gr_Liv_Area Fireplaces Basement_Area Age_Sold                                                                                    
+         58                5    0.9659             0.9636     2.7753  Lot_Area Year_Built Gr_Liv_Area Mo_Sold Basement_Area                                                                                     
+         59                5    0.9651             0.9627     4.4923  Lot_Area Year_Built Gr_Liv_Area Garage_Area Basement_Area                                                                                 
+         60                5    0.9651             0.9627     4.5157  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Basement_Area                                                                               
+         61                6    0.9676             0.9649     1.3059  Lot_Area Gr_Liv_Area Bedroom_AbvGr Mo_Sold Basement_Area Age_Sold                                                                         
+         62                6    0.9676             0.9649     1.3059  Lot_Area Gr_Liv_Area Mo_Sold Basement_Area Total_Bathroom Age_Sold                                                                        
+         63                6    0.9674             0.9647     1.6756  Lot_Area Gr_Liv_Area Garage_Area Mo_Sold Basement_Area Age_Sold                                                                           
+         64                6    0.9673             0.9646     1.8793  Lot_Area Year_Built Gr_Liv_Area Mo_Sold Yr_Sold Basement_Area                                                                             
+         65                6    0.9673             0.9646     1.8793  Lot_Area Year_Built Gr_Liv_Area Mo_Sold Basement_Area Age_Sold                                                                            
+         66                6    0.9673             0.9646     1.8793  Lot_Area Gr_Liv_Area Mo_Sold Yr_Sold Basement_Area Age_Sold                                                                               
+         67                6    0.9673             0.9646     1.8889  Lot_Area Gr_Liv_Area Mo_Sold Basement_Area Deck_Porch_Area Age_Sold                                                                       
+         68                6    0.9673             0.9646     1.8889  Lot_Area Gr_Liv_Area Fireplaces Mo_Sold Basement_Area Age_Sold                                                                            
+         69                6    0.9668             0.9641     2.8574  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Basement_Area Age_Sold                                                                     
+         70                6    0.9668             0.9641     2.8574  Lot_Area Gr_Liv_Area Garage_Area Basement_Area Total_Bathroom Age_Sold                                                                    
+         71                6    0.9668             0.9641     2.8900  Lot_Area Gr_Liv_Area Garage_Area Basement_Area Deck_Porch_Area Age_Sold                                                                   
+         72                6    0.9668             0.9641     2.9629  Lot_Area Year_Built Gr_Liv_Area Garage_Area Yr_Sold Basement_Area                                                                         
+         73                7    0.9677             0.9645     3.1424  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Age_Sold                                                             
+         74                7    0.9677             0.9645     3.1424  Lot_Area Gr_Liv_Area Garage_Area Mo_Sold Basement_Area Total_Bathroom Age_Sold                                                            
+         75                7    0.9676             0.9644     3.2914  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Mo_Sold Yr_Sold Basement_Area                                                               
+         76                7    0.9676             0.9644     3.2914  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Mo_Sold Basement_Area Age_Sold                                                              
+         77                7    0.9676             0.9644     3.2914  Lot_Area Year_Built Gr_Liv_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom                                                              
+         78                7    0.9676             0.9644     3.2914  Lot_Area Year_Built Gr_Liv_Area Mo_Sold Basement_Area Total_Bathroom Age_Sold                                                             
+         79                7    0.9676             0.9644     3.2914  Lot_Area Gr_Liv_Area Bedroom_AbvGr Mo_Sold Yr_Sold Basement_Area Age_Sold                                                                 
+         80                7    0.9676             0.9644     3.2914  Lot_Area Gr_Liv_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Age_Sold                                                                
+         81                7    0.9676             0.9644     3.3024  Lot_Area Gr_Liv_Area Bedroom_AbvGr Mo_Sold Basement_Area Deck_Porch_Area Age_Sold                                                         
+         82                7    0.9676             0.9644     3.3024  Lot_Area Gr_Liv_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                                                        
+         83                7    0.9676             0.9644     3.3059  Lot_Area Gr_Liv_Area Bedroom_AbvGr Fireplaces Mo_Sold Basement_Area Age_Sold                                                              
+         84                7    0.9676             0.9644     3.3059  Lot_Area Gr_Liv_Area Bedroom_AbvGr Mo_Sold Basement_Area Total_Bathroom Age_Sold                                                          
+         85                8    0.9677             0.9641     5.0076  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Deck_Porch_Area Age_Sold                                             
+         86                8    0.9677             0.9641     5.0076  Lot_Area Gr_Liv_Area Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                                            
+         87                8    0.9677             0.9640     5.1320  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area                                                   
+         88                8    0.9677             0.9640     5.1320  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Age_Sold                                                  
+         89                8    0.9677             0.9640     5.1320  Lot_Area Year_Built Gr_Liv_Area Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom                                                  
+         90                8    0.9677             0.9640     5.1320  Lot_Area Year_Built Gr_Liv_Area Garage_Area Mo_Sold Basement_Area Total_Bathroom Age_Sold                                                 
+         91                8    0.9677             0.9640     5.1320  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Age_Sold                                                     
+         92                8    0.9677             0.9640     5.1320  Lot_Area Gr_Liv_Area Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Age_Sold                                                    
+         93                8    0.9677             0.9640     5.1424  Lot_Area Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Basement_Area Age_Sold                                                  
+         94                8    0.9677             0.9640     5.1424  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Total_Bathroom Age_Sold                                              
+         95                8    0.9677             0.9640     5.1424  Lot_Area Gr_Liv_Area Fireplaces Garage_Area Mo_Sold Basement_Area Total_Bathroom Age_Sold                                                 
+         96                8    0.9676             0.9639     5.2880  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area                                               
+         97                9    0.9677             0.9636     7.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area                                   
+         98                9    0.9677             0.9636     7.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Deck_Porch_Area Age_Sold                                  
+         99                9    0.9677             0.9636     7.0000  Lot_Area Year_Built Gr_Liv_Area Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area                                  
+        100                9    0.9677             0.9636     7.0000  Lot_Area Year_Built Gr_Liv_Area Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                                 
+        101                9    0.9677             0.9636     7.0000  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area Age_Sold                                     
+        102                9    0.9677             0.9636     7.0000  Lot_Area Gr_Liv_Area Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                                    
+        103                9    0.9677             0.9636     7.0076  Lot_Area Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Basement_Area Deck_Porch_Area Age_Sold                                  
+        104                9    0.9677             0.9636     7.0076  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                              
+        105                9    0.9677             0.9636     7.0076  Lot_Area Gr_Liv_Area Fireplaces Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                                 
+        106                9    0.9677             0.9635     7.1320  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area                                        
+        107                9    0.9677             0.9635     7.1320  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Basement_Area Age_Sold                                       
+        108                9    0.9677             0.9635     7.1320  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom                                    
+        109               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area                        
+        110               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Basement_Area Deck_Porch_Area Age_Sold                       
+        111               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area                    
+        112               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area Age_Sold                          
+        113               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                   
+        114               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area                       
+        115               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Fireplaces Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                      
+        116               10    0.9677             0.9631     9.0000  Lot_Area Year_Built Gr_Liv_Area Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                         
+        117               10    0.9677             0.9631     9.0000  Lot_Area Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area Age_Sold                          
+        118               10    0.9677             0.9631     9.0000  Lot_Area Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                      
+        119               10    0.9677             0.9631     9.0000  Lot_Area Gr_Liv_Area Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                         
+        120               10    0.9677             0.9631     9.0076  Lot_Area Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold                   
+        121               11    0.9677             0.9625    11.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area         
+        122               11    0.9677             0.9625    11.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Deck_Porch_Area Age_Sold               
+        123               11    0.9677             0.9625    11.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold        
+        124               11    0.9677             0.9625    11.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold           
+        125               11    0.9677             0.9625    11.0000  Lot_Area Year_Built Gr_Liv_Area Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold              
+        126               11    0.9677             0.9625    11.0000  Lot_Area Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold           
+        127               11    0.9677             0.9624    11.1320  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Age_Sold                
+        128               11    0.9676             0.9624    11.2880  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold            
+        129               11    0.9669             0.9615    12.7718  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold        
+        130               11    0.9406             0.9309    67.4599  Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold         
+        131               11    0.8348             0.8080   287.1637  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Total_Bathroom Deck_Porch_Area Age_Sold              
+        132               11    0.6491             0.5924   672.6860  Lot_Area Year_Built Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold            
+        133               12    0.9677             0.9620    13.0000  Lot_Area Year_Built Gr_Liv_Area Bedroom_AbvGr Fireplaces Garage_Area Mo_Sold Yr_Sold Basement_Area Total_Bathroom Deck_Porch_Area Age_Sold
+

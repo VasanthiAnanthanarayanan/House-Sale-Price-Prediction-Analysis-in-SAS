@@ -1,0 +1,193 @@
+                           Model with Heating QC and Season Sold along with their interaction                          1
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                    Class          Levels  Values                   
+                                    -----------  --------  -------------------------
+                                    Heating_QC          4  Ex Fa Gd TA              
+                                    Season_Sold         4  Fall Spring Summer Winter
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                           Model with Heating QC and Season Sold along with their interaction                          2
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                             Dependent Variable: SalePrice                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  15  14516464215    967764281      0.92    0.5432
+                        Error                  64  67061105700   1047829777                    
+                        Corrected Total        79  81577569915                                 
+
+                                     R-Square  Coeff Var  Root MSE  SalePrice Mean
+                                     --------  ---------  --------  --------------
+                                     0.177947   19.73699  32370.20        164007.8
+
+                     Source                        DF    Type I SS  Mean Square   F Value    Pr > F
+                     ----------------------  --------  -----------  -----------  --------  --------
+                     Heating_QC                     3   1289962525    429987508      0.41    0.7461
+                     Season_Sold                    3   1042137680    347379227      0.33    0.8026
+                     Heating_QC*Season_Sold         9  12184364010   1353818223      1.29    0.2588
+
+                     Source                        DF  Type III SS  Mean Square   F Value    Pr > F
+                     ----------------------  --------  -----------  -----------  --------  --------
+                     Heating_QC                     3   1703125576    567708525      0.54    0.6554
+                     Season_Sold                    3   1426618662    475539554      0.45    0.7155
+                     Heating_QC*Season_Sold         9  12184364010   1353818223      1.29    0.2588
+
+
+                           Model with Heating QC and Season Sold along with their interaction                          3
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                  Least Squares Means           
+
+                                       Heating_QC  Season_Sold  SalePrice LSMEAN
+                                       ----------  -----------  ----------------
+                                       Ex          Fall               169458.000
+                                       Ex          Spring             167134.000
+                                       Ex          Summer             183796.000
+                                       Ex          Winter             151858.500
+                                       Fa          Fall               160254.000
+                                       Fa          Spring             166720.000
+                                       Fa          Summer             153958.000
+                                       Fa          Winter             140324.000
+                                       Gd          Fall               160220.500
+                                       Gd          Spring             185338.000
+                                       Gd          Summer             151268.000
+                                       Gd          Winter             167768.000
+                                       TA          Fall               138218.500
+                                       TA          Spring             156226.000
+                                       TA          Summer             176796.000
+                                       TA          Winter             184796.000
+
+
+                           Model with Heating QC and Season Sold along with their interaction                          4
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                  Least Squares Means                         
+                                                                    
+                            Heating_QC*Season_Sold Effect Sliced by Heating_QC for SalePrice  
+
+                                                      Sum of                                  
+                          Heating_QC        DF       Squares   Mean Square   F Value    Pr > F
+                          ----------  --------  ------------  ------------  --------  --------
+                          Ex                 3  3581015329.5  1193671776.5      1.14    0.3400
+                          Fa                 3  1381738335.0   460579445.0      0.44    0.7255
+                          Gd                 3  2421899325.0   807299775.0      0.77    0.5148
+                          TA                 3  5841848700.0  1947282900.0      1.86    0.1456
+
+
+                                                     Model with PLM                05:22 Monday, December 28, 2026     5
+
+
+                                                   The PLM Procedure
+
+
+
+                                                   Store Information                               
+
+                     Item Store             WORK.NEW                                               
+                     Data Set Created From  MYLIB.TEAM8                                            
+                     Created By             PROC GLM                                               
+                     Date Created           28DEC26:05:22:45                                       
+                     Response Variable      SalePrice                                              
+                     Class Variables        Heating_QC Season_Sold                                 
+                     Model Effects          Intercept Heating_QC Season_Sold Heating_QC*Season_Sold
+
+
+
+               Class Level Information
+
+  Class                Levels    Values
+  Heating_QC                4    Ex Fa Gd TA
+  Season_Sold               4    Fall Spring Summer Winter
+
+                              F Test for Heating_QC*Season_Sold Least Squares Means Slice
+
+                                               Num    Den                 
+                              Slice             DF     DF  F Value  Pr > F
+                              -------------  -----  -----  -------  ------
+                              Heating_QC Ex      3     64     1.14  0.3400
+
+                            Simple Differences of Heating_QC*Season_Sold Least Squares Means               
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer                       
+
+                                                                 Standard                                  
+             Slice          Season_Sold  _Season_Sold  Estimate     Error     DF  t Value  Pr > |t|   Adj P
+             -------------  -----------  ------------  --------  --------  -----  -------  --------  ------
+             Heating_QC Ex  Fall         Spring         2324.00     15259     64     0.15    0.8794  0.9987
+             Heating_QC Ex  Fall         Summer          -14338     17061     64    -0.84    0.4038  0.8350
+             Heating_QC Ex  Fall         Winter           17600     15729     64     1.12    0.2674  0.6793
+             Heating_QC Ex  Spring       Summer          -16662     17061     64    -0.98    0.3324  0.7632
+             Heating_QC Ex  Spring       Winter           15276     15729     64     0.97    0.3351  0.7663
+             Heating_QC Ex  Summer       Winter           31938     17482     64     1.83    0.0724  0.2704
+
+                              F Test for Heating_QC*Season_Sold Least Squares Means Slice
+
+                                               Num    Den                 
+                              Slice             DF     DF  F Value  Pr > F
+                              -------------  -----  -----  -------  ------
+                              Heating_QC Fa      3     64     0.44  0.7255
+
+                            Simple Differences of Heating_QC*Season_Sold Least Squares Means               
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer                       
+
+                                                                 Standard                                  
+             Slice          Season_Sold  _Season_Sold  Estimate     Error     DF  t Value  Pr > |t|   Adj P
+             -------------  -----------  ------------  --------  --------  -----  -------  --------  ------
+             Heating_QC Fa  Fall         Spring        -6466.00     23640     64    -0.27    0.7853  0.9928
+             Heating_QC Fa  Fall         Summer         6296.00     23640     64     0.27    0.7908  0.9933
+             Heating_QC Fa  Fall         Winter           19930     26430     64     0.75    0.4536  0.8746
+             Heating_QC Fa  Spring       Summer           12762     20473     64     0.62    0.5353  0.9242
+             Heating_QC Fa  Spring       Winter           26396     23640     64     1.12    0.2683  0.6807
+             Heating_QC Fa  Summer       Winter           13634     23640     64     0.58    0.5661  0.9387
+
+                              F Test for Heating_QC*Season_Sold Least Squares Means Slice
+
+                                               Num    Den                 
+                              Slice             DF     DF  F Value  Pr > F
+                              -------------  -----  -----  -------  ------
+                              Heating_QC Gd      3     64     0.77  0.5148
+
+                            Simple Differences of Heating_QC*Season_Sold Least Squares Means               
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer                       
+
+                                                                 Standard                                  
+             Slice          Season_Sold  _Season_Sold  Estimate     Error     DF  t Value  Pr > |t|   Adj P
+             -------------  -----------  ------------  --------  --------  -----  -------  --------  ------
+             Heating_QC Gd  Fall         Spring          -25118     24723     64    -1.02    0.3135  0.7407
+             Heating_QC Gd  Fall         Summer         8952.50     20895     64     0.43    0.6698  0.9734
+             Heating_QC Gd  Fall         Winter        -7547.50     24723     64    -0.31    0.7611  0.9900
+             Heating_QC Gd  Spring       Summer           34070     22889     64     1.49    0.1415  0.4503
+             Heating_QC Gd  Spring       Winter           17570     26430     64     0.66    0.5086  0.9099
+             Heating_QC Gd  Summer       Winter          -16500     22889     64    -0.72    0.4736  0.8884
+
+                              F Test for Heating_QC*Season_Sold Least Squares Means Slice
+
+                                               Num    Den                 
+                              Slice             DF     DF  F Value  Pr > F
+                              -------------  -----  -----  -------  ------
+                              Heating_QC TA      3     64     1.86  0.1456
+
+                            Simple Differences of Heating_QC*Season_Sold Least Squares Means               
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer                       
+
+                                                                 Standard                                  
+             Slice          Season_Sold  _Season_Sold  Estimate     Error     DF  t Value  Pr > |t|   Adj P
+             -------------  -----------  ------------  --------  --------  -----  -------  --------  ------
+             Heating_QC TA  Fall         Spring          -18008     24723     64    -0.73    0.4690  0.8854
+             Heating_QC TA  Fall         Summer          -38578     24723     64    -1.56    0.1236  0.4083
+             Heating_QC TA  Fall         Winter          -46578     20895     64    -2.23    0.0293  0.1264
+             Heating_QC TA  Spring       Summer          -20570     26430     64    -0.78    0.4393  0.8640
+             Heating_QC TA  Spring       Winter          -28570     22889     64    -1.25    0.2165  0.5989
+             Heating_QC TA  Summer       Winter        -8000.00     22889     64    -0.35    0.7279  0.9852
+

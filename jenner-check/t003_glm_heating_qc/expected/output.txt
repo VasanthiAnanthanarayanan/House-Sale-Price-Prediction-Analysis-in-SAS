@@ -1,0 +1,139 @@
+                                One-Way ANOVA with SalePrice as Heating_QC using levene                                1
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information     
+
+                                           Class         Levels  Values     
+                                           ----------  --------  -----------
+                                           Heating_QC         4  Ex Fa Gd TA
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                                One-Way ANOVA with SalePrice as Heating_QC using levene                                2
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                             Dependent Variable: SalePrice                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3   1289962526    429987509      0.41    0.7484
+                        Error                  76  80287607390   1056415887                    
+                        Corrected Total        79  81577569915                                 
+
+                                     R-Square  Coeff Var  Root MSE  SalePrice Mean
+                                     --------  ---------  --------  --------------
+                                     0.015813   19.81769  32502.55        164007.8
+
+                           Source            DF   Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  ----------  -----------  --------  --------
+                           Heating_QC         3  1289962526    429987509      0.41    0.7484
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           Heating_QC         3   1289962526    429987509      0.41    0.7484
+
+
+                                One-Way ANOVA with SalePrice as Heating_QC using levene                                3
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                            
+                                  Levene's Test for Homogeneity of SalePrice Variance     
+                                      ANOVA of Squared Deviations from Group Means        
+
+                                                      Sum of      Mean                    
+                              Source            DF   Squares    Square   F Value    Pr > F
+                              ----------  --------  --------  --------  --------  --------
+                              Heating_QC         3  3.023E18  1.008E18      0.57    0.6392
+                              Error             76  1.353E20  1.781E18                    
+
+
+                                One-Way ANOVA with SalePrice as Heating_QC using levene                                4
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+
+                            Level of                          ----------SalePrice----------
+                            Heating_QC                  N             Mean          Std Dev
+                            ------------     ------------     ------------     ------------
+                            Ex                         32       167092.875       32034.3775
+                            Fa                         16       156570.250       27053.8394
+                            Gd                         16       162988.000       33409.2442
+                            TA                         16       166294.750       37196.8174
+
+
+                              One-Way ANOVA with SalePrice as Heating_QC including lsmeans                             5
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information     
+
+                                           Class         Levels  Values     
+                                           ----------  --------  -----------
+                                           Heating_QC         4  Ex Fa Gd TA
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                              One-Way ANOVA with SalePrice as Heating_QC including lsmeans                             6
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                             Dependent Variable: SalePrice                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3   1289962526    429987509      0.41    0.7484
+                        Error                  76  80287607390   1056415887                    
+                        Corrected Total        79  81577569915                                 
+
+                                     R-Square  Coeff Var  Root MSE  SalePrice Mean
+                                     --------  ---------  --------  --------------
+                                     0.015813   19.81769  32502.55        164007.8
+
+                           Source            DF   Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  ----------  -----------  --------  --------
+                           Heating_QC         3  1289962526    429987509      0.41    0.7484
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           Heating_QC         3   1289962526    429987509      0.41    0.7484
+
+
+                              One-Way ANOVA with SalePrice as Heating_QC including lsmeans                             7
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                  Least Squares Means     
+
+                                              Heating_QC  SalePrice LSMEAN
+                                              ----------  ----------------
+                                              Ex                167092.875
+                                              Fa                156570.250
+                                              Gd                162988.000
+                                              TA                166294.750
+
+
+                              One-Way ANOVA with SalePrice as Heating_QC including lsmeans                             8
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                   The GLM Procedure
+                                                  Least Squares Means                      
+                                                               
+                                 Heating_QC Effect Sliced by Heating_QC for SalePrice      
+
+                                                    Sum of                                 
+                            Heating_QC        DF   Squares  Mean Square   F Value    Pr > F
+                            ----------  --------  --------  -----------  --------  --------
+                            Ex                 0                                           
+                            Fa                 0                                           
+                            Gd                 0                                           
+                            TA                 0                                           
+
