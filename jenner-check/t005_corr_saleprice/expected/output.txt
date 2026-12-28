@@ -1,0 +1,28 @@
+                                                   Correlations Plots              05:22 Monday, December 28, 2026     1
+
+                                                   The CORR Procedure
+
+              1  With Variables:  SalePrice
+              6       Variables:  Lot_Area Gr_Liv_Area Garage_Area Basement_Area Deck_Porch_Area Age_Sold
+
+
+                                                   Simple Statistics
+
+              Variable                N          Mean      Std Dev         Sum      Minimum       Maximum
+
+              SalePrice              80  164007.75000  32134.52143    13120620  88438.00000  241126.00000
+              Lot_Area               80    9468.50000   2567.85173      757480   5149.00000   13942.00000
+              Gr_Liv_Area            80    1579.25000    495.24875      126340    803.00000    2387.00000
+              Garage_Area            80     352.75000    204.52214       28220      9.00000     698.00000
+              Basement_Area          80     982.00000    410.17378       78560    307.00000    1683.00000
+              Deck_Porch_Area        80     254.75000    143.37324       20380     16.00000     499.00000
+              Age_Sold               80      28.75000     17.47150        2300     -1.00000      58.00000
+
+
+                                       Pearson Correlation Coefficients, N = 80
+                                              Prob > |r| under H0: Rho=0
+
+                          Lot_Area   Gr_Liv_Area   Garage_Area  Basement_Area  Deck_Porch_Area      Age_Sold
+
+           SalePrice       0.08206       0.79030       0.31933        0.35065          0.05762      -0.57094
+                            0.4693        <.0001        0.0039         0.0014           0.6117        <.0001

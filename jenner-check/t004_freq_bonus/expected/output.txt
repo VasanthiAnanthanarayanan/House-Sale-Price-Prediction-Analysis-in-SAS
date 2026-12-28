@@ -1,0 +1,104 @@
+                                                   The Jenner System               05:22 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                               Bonus    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   0          65       81.25            65        81.25
+                                   1          15       18.75            80       100.00
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+                            Fireplaces    Frequency     Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                                     0          80      100.00            80       100.00
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                    Cumulative    Cumulative
+                            Lot_Shape_2    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                                      0          40       50.00            40        50.00
+                                      1          40       50.00            80       100.00
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                              Table of Bonus by Fireplaces
+
+                                               Bonus     Fireplaces
+
+                                               Frequency|
+                                               Percent  |
+                                               Row Pct  |
+                                               Col Pct  |       0|  Total
+                                               ---------+--------+
+                                                      0 |     65 |     65
+                                                        |  81.25 |  81.25
+                                                        | 100.00 |
+                                                        |  81.25 |
+                                               ---------+--------+
+                                                      1 |     15 |     15
+                                                        |  18.75 |  18.75
+                                                        | 100.00 |
+                                                        |  18.75 |
+                                               ---------+--------+
+                                               Total          80       80
+                                                          100.00   100.00
+
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     5
+
+                                                   The FREQ Procedure
+
+                                             Table of Bonus by Lot_Shape_2
+
+                                          Bonus     Lot_Shape_2
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |     32 |     33 |     65
+                                                   |  40.00 |  41.25 |  81.25
+                                                   |  49.23 |  50.77 |
+                                                   |  80.00 |  82.50 |
+                                          ---------+--------+--------+
+                                                 1 |      8 |      7 |     15
+                                                   |  10.00 |   8.75 |  18.75
+                                                   |  53.33 |  46.67 |
+                                                   |  20.00 |  17.50 |
+                                          ---------+--------+--------+
+                                          Total          40       40       80
+                                                      50.00    50.00   100.00
+
+
+                                                   The Jenner System               05:22 Monday, December 28, 2026     6
+
+                                                   The FREQ Procedure
+
+                                              Table of Fireplaces by Bonus
+
+                                          Fireplaces     Bonus
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |     65 |     15 |     80
+                                                   |  81.25 |  18.75 | 100.00
+                                                   |  81.25 |  18.75 |
+                                                   | 100.00 | 100.00 |
+                                          ---------+--------+--------+
+                                          Total          65       15       80
+                                                      81.25    18.75   100.00
+

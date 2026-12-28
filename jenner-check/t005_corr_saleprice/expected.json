@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-28T05:22:59.548519Z",
+  "_captured_run_id": "r_673df8eceab9444f8cadfda264cfca7d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYLIB.TEAM8 has 80 observations and 19 variables.",
+    "NOTE: PROCEDURE CORR used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

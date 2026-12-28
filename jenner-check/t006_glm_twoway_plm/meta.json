@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_glm_twoway_plm",
+  "source_file": "SAS_Project.sas",
+  "source_blob_sha": "f62a7d15d56de55f440be97af86d0cdb7f52b8dc",
+  "source_commit": "9ef5e7dacef317e75e31205bec57444903eacaf7",
+  "notes": "SAS_Project.sas (Q16: lines 283-302); analysis statements copied unchanged; autoexec builds an 80-row stand-in for the Team8 data set (not in the repo) and points the MYLIB libref at it"
+}

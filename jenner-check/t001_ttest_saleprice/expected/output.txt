@@ -1,0 +1,50 @@
+                                     Testing Whether the Mean Sale Price is 135000                                     1
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                  The TTEST Procedure
+                                                  Variable:  SalePrice
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     80    164008   32134.5    3592.7   88438.0    241126
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                 164008    156857    171159   32134.5   27810.9   38062.5
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    79      8.07    <.0001
+
+
+                        Two-sample t-Test Comparing homes with masonry veneer and those without                        2
+                                                                                   05:22 Monday, December 28, 2026
+
+                                                  The TTEST Procedure
+                                                  Variable:  SalePrice
+
+               Masonry_Veneer  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+               --------------  -------------  --------  --------  --------  --------  --------  --------
+               No                                   54    164076   33391.5    4544.0   88438.0    241126
+               Yes                                  26    163866   29988.1    5881.1    119464    220212
+               Diff (1-2)      Pooled                      210.1   32339.7    7719.6                    
+               Diff (1-2)      Satterthwaite               210.1              7432.1                    
+
+               Masonry_Veneer  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+               --------------  -------------  --------  --------  --------  --------  --------  --------
+               No                               164076    154962    173190   33391.5   28069.7   41222.3
+               Yes                              163866    151753    175978   29988.1   23518.4   41395.8
+               Diff (1-2)      Pooled            210.1  -15158.5   15578.8   32339.7   27964.6   38350.5
+               Diff (1-2)      Satterthwaite     210.1  -14686.7   15106.9                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            78      0.03    0.9784
+                                 Satterthwaite  Unequal      54.583      0.03    0.9775
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        53        25      1.24    0.5668
+
